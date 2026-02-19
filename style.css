@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f5;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.card {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#captchaSection {
+    display: none;
+    margin-top: 15px;
+}
+
+.captcha-text {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    background: #eee;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
